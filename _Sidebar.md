@@ -1,6 +1,6 @@
 * ServiceClient
   * NewQuery<Model>
-    * Where
+    * [Where](/Where)
     * OrderBy
     * OrderByDescending
     * Paging
