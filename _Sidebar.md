@@ -7,4 +7,4 @@
     * ToListAsync
     * FirstOrDefaultAsync
  
-* Samples
+* [Samples] (https://github.com/EifelMono/SmartDose.RestClient/wiki/ServiceClient-Samples)
