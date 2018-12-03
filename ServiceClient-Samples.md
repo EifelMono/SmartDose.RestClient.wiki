@@ -1,5 +1,6 @@
 ```csharp
-using (var serviceClient = new MasterData1000.ServiceClient("net.tcp://localhost:10000/MasterData/"))
+using (var serviceClient = new MasterData1000
+                                 .ServiceClient("net.tcp://localhost:10000/MasterData/"))
 {
   serviceClient.OnClientEvent += (e) =>
   {
