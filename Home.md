@@ -5,4 +5,4 @@ Fancy NuGet's used in the project
 * [Avalon Editor](https://github.com/icsharpcode/AvalonEdit)
 
 Other Stuff
-* [ServiceClient with Expression Queries](https://github.com/icsharpcode/AvalonEdit)
+* [ServiceClient with Expression Queries](https://github.com/EifelMono/SmartDose.RestClient/wiki/ServiceClient)
