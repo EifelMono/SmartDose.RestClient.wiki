@@ -52,7 +52,7 @@ if (await serviceClient
     .ToListAsync() is var medList&& medList.IsOk)
 ```
 
-* Where with orderby and List as result 
+* Where with orderby and list as result 
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
@@ -61,7 +61,7 @@ if (await serviceClient
     .ToListAsync() is var medList&& medList.IsOk)
 ```
 
-* Where with orderby desc and List as result 
+* Where with orderby desc and list as result 
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
@@ -69,7 +69,7 @@ if (await serviceClient
     .OrderByDescending(m => m.Identifier)
     .ToListAsync() is var medList&& medList.IsOk)
 ```
-* Where with orderby, paging and List as result 
+* Where with orderby, paging and list as result 
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
