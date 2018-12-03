@@ -1,4 +1,5 @@
-* NewQuery<Model>
+* ServiceClient
+** NewQuery<Model>
 * Where
 * OrderBy
 * OrderByDescending
