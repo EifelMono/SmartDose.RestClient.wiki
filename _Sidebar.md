@@ -1,7 +1,7 @@
-NewQuery<Model>
-Where
-OrderBy
-OrderByDescending
-Paging
-ToListAsync
-FirstOrDefaultAsync
+* NewQuery<Model>
+* Where
+* OrderBy
+* OrderByDescending
+* Paging
+* ToListAsync
+* FirstOrDefaultAsync
