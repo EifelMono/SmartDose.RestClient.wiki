@@ -29,8 +29,17 @@ using (var serviceClient = new MasterData1000
 ```
 * Where Only with item as result
 ```csharp
-if (serviceClient
+if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
     .Where(m => m.Name.StartsWith("A"))
+    .FirstOrDefaultAsync() is var med && med.IsOk)
+```
+
+* Where Only with orderby  and item as result 
+```csharp
+if (await serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .OrderBy(m => m.Identifiert)
     .FirstOrDefaultAsync() is var med && med.IsOk)
 ```
