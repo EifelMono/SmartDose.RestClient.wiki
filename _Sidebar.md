@@ -1,6 +1,6 @@
 * ServiceClient
   * NewQuery<Model>
-    * [Where](/Where)
+    * [Where](https://github.com/EifelMono/SmartDose.RestClient/wiki/Where)
     * OrderBy
     * OrderByDescending
     * Paging
