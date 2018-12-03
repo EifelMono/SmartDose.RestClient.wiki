@@ -1,8 +1,8 @@
 * ServiceClient
   * NewQuery<Model>
     * Where
-* OrderBy
-* OrderByDescending
-* Paging
-* ToListAsync
-* FirstOrDefaultAsync
+    * OrderBy
+    * OrderByDescending
+    * Paging
+    * ToListAsync
+    * FirstOrDefaultAsync
