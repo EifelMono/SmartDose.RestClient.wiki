@@ -1,6 +1,0 @@
-Where
-OrderBy
-OrderByDescending
-Paging
-FirstOrDefaultAsync
-ToListAsync
