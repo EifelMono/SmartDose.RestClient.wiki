@@ -6,3 +6,5 @@
     * Paging
     * ToListAsync
     * FirstOrDefaultAsync
+ 
+* Samples
