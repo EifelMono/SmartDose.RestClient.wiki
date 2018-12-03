@@ -49,5 +49,32 @@ if (await serviceClient
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
     .Where(m => m.Name.StartsWith("A"))
-    .ToListAsync() is var med && med.IsOk)
+    .ToListAsync() is var medList&& medList.IsOk)
+```
+
+* Where with orderby and List as result 
+```csharp
+if (await serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .OrderBy(m => m.Identifier)
+    .ToListAsync() is var medList&& medList.IsOk)
+```
+
+* Where with orderby desc and List as result 
+```csharp
+if (await serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .OrderByDescending(m => m.Identifier)
+    .ToListAsync() is var medList&& medList.IsOk)
+```
+* Where with orderby, paging and List as result 
+```csharp
+if (await serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .OrderBy(m => m.Identifier)
+    .Paging(10, 100)
+    .ToListAsync() is var medList&& medList.IsOk)
 ```
