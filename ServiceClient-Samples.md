@@ -44,7 +44,7 @@ if (await serviceClient
     .FirstOrDefaultAsync() is var med && med.IsOk)
 ```
 
-* Where with List as result 
+* Where with list as result 
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
