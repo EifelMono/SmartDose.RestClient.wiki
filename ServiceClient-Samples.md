@@ -20,8 +20,8 @@ using (var serviceClient = new MasterData1000.ServiceClient("net.tcp://localhost
     Console.WriteLine($"Query medicine Data={medList.Data.ToJson()}");
     Console.WriteLine($"sql {medList.Debug}");
     medList.Data.ForEach(m => Console.WriteLine(m.Name));
- }
- else
-   Console.WriteLine($"Query medicine Error Result='{medList.Status}' ({medList.StatusAsInt})");
+  }
+  else
+    Console.WriteLine($"Query medicine Error Result='{medList.Status}' ({medList.StatusAsInt})");
 }
 ```
