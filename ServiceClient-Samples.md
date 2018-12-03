@@ -1,3 +1,4 @@
+* FullSample
 ```csharp
 using (var serviceClient = new MasterData1000
                                  .ServiceClient("net.tcp://localhost:10000/MasterData/"))
@@ -25,4 +26,11 @@ using (var serviceClient = new MasterData1000
   else
     Console.WriteLine($"Query medicine Error Result='{medList.Status}' ({medList.StatusAsInt})");
 }
+```
+* Where Only with item as result
+```csharp
+if (serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .FirstOrDefaultAsync() is var med && med.IsOk)
 ```
