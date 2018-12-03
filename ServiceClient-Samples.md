@@ -27,7 +27,7 @@ using (var serviceClient = new MasterData1000
     Console.WriteLine($"Query medicine Error Result='{medList.Status}' ({medList.StatusAsInt})");
 }
 ```
-* Where Only with item as result
+* Where with item as result
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
@@ -35,11 +35,19 @@ if (await serviceClient
     .FirstOrDefaultAsync() is var med && med.IsOk)
 ```
 
-* Where Only with orderby  and item as result 
+* Where with orderby and item as result 
 ```csharp
 if (await serviceClient
     .NewQuery<MasterData1000.Medicine>()
     .Where(m => m.Name.StartsWith("A"))
-    .OrderBy(m => m.Identifiert)
+    .OrderBy(m => m.Identifier)
     .FirstOrDefaultAsync() is var med && med.IsOk)
+```
+
+* Where with List as result 
+```csharp
+if (await serviceClient
+    .NewQuery<MasterData1000.Medicine>()
+    .Where(m => m.Name.StartsWith("A"))
+    .ToListAsync() is var med && med.IsOk)
 ```
