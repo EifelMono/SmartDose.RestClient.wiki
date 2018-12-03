@@ -1,10 +1,8 @@
 * ServiceClient
   * NewQuery<Model>
     * [Where](https://github.com/EifelMono/SmartDose.RestClient/wiki/Where)
-    * OrderBy
-    * OrderByDescending
+    * OrderBy/OrderByDescending
     * Paging
-    * ToListAsync
-    * FirstOrDefaultAsync
+    * ToListAsync/FirstOrDefaultAsync
  
 * [Samples](https://github.com/EifelMono/SmartDose.RestClient/wiki/ServiceClient-Samples)
